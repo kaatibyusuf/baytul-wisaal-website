@@ -215,3 +215,56 @@ h3 { font-weight: 700; letter-spacing: -.01em; }
   * { transition: none !important; }
 }
 .audience .narrow { max-width: 60rem; }
+
+/* ---------- about page ---------- */
+.hero.short { min-height: 64svh; min-height: max(64svh, 480px); }
+.hero.short .hero-in { padding-bottom: 90px; }
+.hero.short h1 { max-width: 9em; }
+.hero.short .heart { width: min(44vw, 640px); top: 10vh; right: -6vw; }
+.cgrid { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; margin-top: 52px; }
+.cgrid .card { flex: 1 1 320px; max-width: 380px; }
+.meaning { padding: clamp(72px, 9vw, 120px) 0; background: #fff; }
+.mgrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-top: 52px; }
+.mean { background: var(--tint); border-radius: 22px; padding: clamp(26px, 3vw, 38px); }
+.mean h3 { margin-top: 22px; font-size: 1.25rem; color: var(--aqua); }
+.mean p { margin-top: 10px; color: var(--soft); }
+.mean .ic { background: #fff; }
+.ic.baa { font-size: 1.9rem; font-weight: 700; line-height: 1; padding-bottom: 6px; }
+@media (max-width: 860px) {
+  .mgrid { grid-template-columns: 1fr; }
+  .hero.short .heart { width: 66vw; right: -18vw; top: 70px; }
+  .hero.short { min-height: 70svh; }
+}
+
+/* about page: one uniform Deep Aqua background */
+.about.band, .meaning.band { background: var(--aqua); }
+.about.band { padding-bottom: 0; }
+.meaning.band { padding-top: clamp(64px, 8vw, 100px); }
+.about.band .big { color: #fff; }
+.about.band p + p { color: rgba(255,255,255,.88); }
+.about.band :focus-visible, .meaning.band :focus-visible { outline-color: #fff; }
+.mean { background: #fff; }
+.mean .ic { background: var(--tint); }
+.mean p { color: var(--soft); }
+
+/* home page: uniform Deep Aqua sections */
+.about.band, .audience.band, .parents.band { background: var(--aqua); }
+.about.band { padding-bottom: clamp(64px, 8vw, 100px); }
+#about.band + .offer.band { padding-top: 0; }
+.about.band .values li + li { border: 0; }
+.values b { color: #fff; }
+.values span { color: rgba(255,255,255,.88); }
+.audience.band h2, .parents.band h2 { color: #fff; }
+.panel.deep { background: rgba(255,255,255,.14); }
+.parents.band .ic { background: rgba(255,255,255,.16); color: #fff; }
+.parents.band .plead { color: rgba(255,255,255,.9); }
+.audience.band :focus-visible, .parents.band :focus-visible { outline-color: #fff; }
+
+/* one single background across the whole page: the hero's */
+html { background: #0f4a62; }
+body { background: transparent; }
+body::before { content: ''; position: fixed; inset: 0; z-index: -1; background: #0f4a62 url('assets/hero-bg.jpg') center / cover no-repeat; }
+body::after { content: ''; position: fixed; inset: 0; z-index: -1; background: rgba(25, 104, 126, .56); pointer-events: none; }
+.hero, .reviews, .finale { background: transparent; }
+.hero::before, .reviews::before, .finale::before { display: none; }
+.about.band, .offer.band, .audience.band, .parents.band, .meaning.band { background: transparent; }
